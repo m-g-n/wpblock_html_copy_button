@@ -36,7 +36,7 @@
   "license": "GPL-2.0+",
   "devDependencies": {
     "@wordpress/env": "^12.0.0",
-    "@wordpress/scripts": "^36.0.0",
+    "@wordpress/scripts": "^37.3.0",
     "autoprefixer": "^10.6.1",
     "cpy-cli": "^7.0.0",
     "cssnano": "^9.1.2",
